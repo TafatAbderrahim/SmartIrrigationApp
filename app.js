@@ -2,6 +2,8 @@
 const express = require('express');
 const irrigationRoutes = require('./routes/irrigation');
 const sensorRoutes = require('./routes/sensor');
+const batteryRouter = require('./routes/battery');
+app.use('/battery', batteryRouter);
 
 const app = express();
 app.use(express.json());
